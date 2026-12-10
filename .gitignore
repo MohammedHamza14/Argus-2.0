@@ -1,0 +1,63 @@
+# Virtual Environments
+venv/
+**/venv/
+.venv/
+**/.venv/
+env/
+ENV/
+
+# Python Bytecode & Caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*$py.class
+.pytest_cache/
+*.egg-info/
+build/
+
+# Node & Frontend Builds
+node_modules/
+**/node_modules/
+frontend/dist/
+dist/
+dist-ssr/
+*.local
+
+# Environment Variables & Secrets
+.env
+.env.*
+*.env
+
+# AI Model Weights & Runtime Configs
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+.ultralytics/
+
+# Media, Video Files & Test Binary Outputs
+media/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+tests/*.jpg
+tests/*.mp4
+
+# Local Databases
+*.sqlite3
+*.sqlite
+*.db
+
+# Logs & OS/Editor Files
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
